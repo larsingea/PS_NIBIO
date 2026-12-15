@@ -10,3 +10,7 @@ scopes:
   description: Datamodell (SOSI UML (XMI))
   package: EAPK_B057C1C9_AAD7_45ad_A735_6777CA0DA9AC
   package_name: Produktspesifikasjon Jordsmonn - 20260901
+- name: Jordsmonn_egenmodell
+  url: inputs/jordsmonn/jordsmonn-egenmodell.feature_types.json
+  generator: custom
+  description: ''
