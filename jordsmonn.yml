@@ -1,0 +1,12 @@
+metadataId: 0b960bb3-d9af-499e-a204-72833a4bcaaa
+output_directory: produktspesifikasjon
+product_slug: jordsmonn
+updated: '2026-12-15'
+outputs: geopackage,xsd,jsonschema
+scopes:
+- name: Jordsmonn_UML
+  url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Skog%20og%20landskap/Produktspesifikasjon%20Jordsmonn%20-%2020260901.xml
+  generator: xmi
+  description: Datamodell (SOSI UML (XMI))
+  package: EAPK_B057C1C9_AAD7_45ad_A735_6777CA0DA9AC
+  package_name: Produktspesifikasjon Jordsmonn - 20260901
